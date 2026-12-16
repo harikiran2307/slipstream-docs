@@ -1,0 +1,45 @@
+# Changes
+
+## 0.6.0 (2026-12-16)
+
+Safer against hidden instructions. Slipstream now checks every risky step (sending, paying, deleting, accepting, calling, running commands) against your own words: if something on a web page, in an email or in a document leads it somewhere you didn't ask for, it stops and asks you. Text hidden on a page is left out, invisible buttons can't be clicked by name, and a request heard while a video is playing needs a click. What you do ask for still runs at once. Tasks it has learned are now repeated however you word them, without asking Claude.
+
+## 0.5.0 (2026-12-16)
+
+Simple requests are much faster. Say what you want in your own words, like "can you open up my albums", "back to the top" or "right-click the budget file": when it is one step and the name is on the screen, Slipstream does it at once, without asking Claude. "Type pasta recipes and press return" now presses Return instead of typing those words. The line under the orb is clear Liquid Glass on macOS 26 and later.
+
+## 0.4.2 (2026-12-16)
+
+Say "go back to my desktop" and Slipstream shows your desktop, even from a full-screen app; "bring my windows back" undoes it. Fixed: leaving a full-screen app while Slipstream was running could pull you straight back into it. Slipstream also no longer closes Finder, which macOS needs for the desktop.
+
+## 0.4.1 (2026-12-16)
+
+Moving the mouse no longer has to stop a task: switch off "Moving the Mouse Stops the Task" in the menu. It is on until you change it, and Esc twice, the shortcut, Stop and saying "stop" always work.
+
+## 0.4.0 (2026-12-15)
+
+Slipstream starts sooner: it opens apps and sites, scrolls and does searches it has learned while you are still talking, and your words are ready about half a second sooner after you stop. Ask First, a new switch in the menu, makes it ask before it sends, pays, deletes or runs a script; it is off until you switch it on. Clicking is faster: "click 300 times" clicks ten times a second, and different buttons in a row no longer wait for the whole screen to settle.
+
+## 0.3.0 (2026-12-15)
+
+A live thinking panel. A small card at the right of the screen, with a friendly face, shows what Slipstream is thinking and each step as it happens. Answers and summaries appear there in full, and it fades away by itself. Drag it anywhere, or switch it off in the menu. Slipstream also starts on the first step while Claude is still writing the rest.
+
+## 0.2.3 (2026-12-15)
+
+Faster, and it works over full-screen windows. Slipstream now answers as soon as a task has worked instead of waiting for the screen to settle, and no longer sits through fixed pauses. "Pause the video", "play the next video" and "back to Safari" happen without asking Claude. Its pointer, highlights, replies and the Memory window now show when an app is full screen.
+
+## 0.2.2 (2026-12-15)
+
+Simple requests are done directly instead of with scripts. Quitting apps, changing the volume and hiding windows are now ordinary steps, and "scroll down", "close Music and Safari", "set Music's volume to 80" and "take a screenshot" happen at once without asking Claude. Slipstream also no longer says an app has quit when it is still open.
+
+## 0.2.1 (2026-12-15)
+
+Fixes: Slipstream no longer ends up looking at itself after an app quits, "click the first one" goes straight to Claude, and one mouse movement counts as one stop.
+
+## 0.2.0 (2026-12-15)
+
+Slipstream now learns. Tasks that worked are repeated in about half a second without asking Claude, it remembers what you tell it ("remember that I use Apple Mail for email"), and Memory… in the menu shows everything it has learned, with a button to delete each item and a switch to turn it off.
+
+## 0.1.0 (2026-12-15)
+
+The first public version: control your Mac by voice or typing, with a one-line install.
