@@ -23,8 +23,7 @@ This describes version 0.7.1 for the Mac and version 0.6.2 for Windows. What is 
    picture of it. It answers with steps, such as open, click, type or scroll.
 5. **The steps run one after another.** Slipstream waits for the screen to settle between them. Right before it
    clicks something it chose by name, it checks that it is still there. If a list has moved, it finds the right item again.
-   Files that show the same name are told apart by what stands next to them, such as the kind. If nothing tells
-   them apart and the list has changed, it clicks nothing and looks again. If a step fails, it stops there, and Claude decides what to do next.
+   It can still mix up files that show the same name, so delete those yourself for now. If a step fails, it stops there, and Claude decides what to do next.
 
 Harmless steps can start early. Opening apps and sites, scrolling and searches it has learned can begin while you are
 still talking. Steps that can't be taken back, such as sending or deleting, wait until everything is known.

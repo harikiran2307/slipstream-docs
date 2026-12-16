@@ -4,6 +4,8 @@
 
 Fewer needless questions, and safer clicks on things with the same name. Setting a colour, such as typing a colour code while Slipstream draws, no longer makes it ask first, and neither does putting a shape behind others. Everything else is still asked about as before. And when several files in a list show the same name, Slipstream tells them apart by what stands next to them, such as their kind. If nothing does and the list has changed, it looks again instead of clicking.
 
+**Known problem in 0.7.0 and 0.7.1:** if the file it chose disappears just before the click, Slipstream can take another one that shows the same name. Delete such files yourself until the next version, which fixes this.
+
 ## 0.7.0 (2026-12-17)
 
 Safer clicks, and you choose the model. Slipstream now checks right before every click that it is still the thing it chose. Before, when it worked through a list, such as moving two files to the Trash one after the other, the list could move up and the next click could land on the wrong one. Now it finds the right one again, or stops. Clicking a file by name in the Finder is faster too. And there is a new Model menu: leave it on Automatic, or pick Haiku, Sonnet, Opus or, with Claude Max, Fable.
