@@ -2,6 +2,7 @@ name: Request access
 description: Ask for an invitation to use Slipstream
 title: "Access request"
 labels: ["access request"]
+assignees: ["harikiran2307"]
 body:
   - type: markdown
     attributes:
