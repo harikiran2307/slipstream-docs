@@ -22,7 +22,7 @@ To ask for one, [request access](https://github.com/harikiran2307/slipstream-doc
 
 ## Setting it up
 
-If you've been invited, the person who invited you gives you the install line. It downloads about 2.5 GB, installs
+If you're invited, you get an installer. It downloads about 2.5 GB, installs
 Claude's command line tool if you don't have it, and asks you to sign in to Claude in your browser.
 
 Then, in **System Settings › Privacy & Security**, switch on **Slipstream** under **Accessibility**
