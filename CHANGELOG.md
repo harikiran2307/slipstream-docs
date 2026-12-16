@@ -1,5 +1,9 @@
 # Changes
 
+## 0.7.0 (2026-12-17)
+
+Safer clicks, and you choose the model. Slipstream now checks right before every click that it is still the thing it chose. Before, when it worked through a list, such as moving two files to the Trash one after the other, the list could move up and the next click could land on the wrong one. Now it finds the right one again, or stops. Clicking a file by name in the Finder is faster too. And there is a new Model menu: leave it on Automatic, or pick Haiku, Sonnet, Opus or, with Claude Max, Fable.
+
 ## 0.6.2 (2026-12-16)
 
 Sees what is open on top. Slipstream now always sees an open drop-down menu, a small panel or a web page's own dialog, even in a very crowded window or on a very long page, and looks at it first. It also clicks in the right place on text in menus and panels: before, with one of them open, it could aim beside the text, or take a button in it for invisible.
