@@ -1,6 +1,6 @@
 # How Slipstream works
 
-This describes version 0.6.1.
+This describes version 0.6.2.
 
 ## The parts
 
