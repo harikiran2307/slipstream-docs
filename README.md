@@ -1,20 +1,22 @@
 # Slipstream
 
-Tell your Mac what to do, by voice or by typing, and watch it happen. Slipstream clicks, types and
-switches apps for you while your own cursor stays where you left it.
+Tell your computer what to do, by voice or by typing, and watch it happen. Slipstream clicks, types and
+switches apps for you, on a Mac or a Windows PC.
 
 > "Open Music and play my liked songs" · "In WhatsApp, tell Jasmine I'll be ten minutes late" ·
 > "Find flights to Paris in Safari" · "Show me where the export button is" · "Put a clock on the screen"
 
 ![Slipstream drawing a sailing boat at sunset in Excalidraw](images/slipstream.jpg)
 
-See it working on the [website](https://claude.ai/artifact/RD1pDytP5XpjcexwNQEbBN).
+See it working on the [website](https://slipstreamai.in).
 
-This page holds Slipstream's guide, its [list of changes](CHANGELOG.md), [how it works](docs/HOW_IT_WORKS.md) and its
+**On Windows?** Follow the [guide for Windows](docs/WINDOWS.md). The rest of this page is about the Mac.
+
+Here you'll find the guides, the [list of changes](CHANGELOG.md), [how it works](docs/HOW_IT_WORKS.md) and its
 [license](LICENSE). The app and its code aren't here: Slipstream is **by invitation for now**.
 To ask for one, [request access](https://github.com/harikiran2307/slipstream-docs/issues/new?template=request-access.yml).
 
-## What you need
+## What you need on a Mac
 
 - a Mac with **Apple silicon** (M1 or newer), **macOS 14** or newer, and about 6 GB of free space;
 - a paid **Claude subscription** (Pro or Max). Slipstream thinks with your own subscription, through
@@ -171,4 +173,4 @@ source. If the owner gave you a copy, you may run it for yourself; you may not c
 or build anything on it.
 The full terms are in [LICENSE](LICENSE). Software and speech models made by others keep their own licenses.
 
-Slipstream is an independent project, not made or endorsed by Anthropic, OpenAI or Apple.
+Slipstream is an independent project, not made or endorsed by Anthropic, OpenAI, Apple or Microsoft.
