@@ -1,6 +1,7 @@
 # How Slipstream works
 
-This describes version 0.6.2, on a Mac and on Windows. What is different on Windows is [at the end](#on-windows).
+This describes version 0.7.0 for the Mac and version 0.6.2 for Windows. What is different on Windows is
+[at the end](#on-windows).
 
 ## The parts
 
@@ -20,8 +21,9 @@ This describes version 0.6.2, on a Mac and on Windows. What is different on Wind
 3. **Then it looks for a task it has learned.** If it has done this before, it repeats the steps without asking Claude.
 4. **Everything else goes to Claude.** It gets your words, the text and buttons of the window in front, and sometimes a
    picture of it. It answers with steps, such as open, click, type or scroll.
-5. **The steps run one after another.** Slipstream waits for the screen to settle between them. If a step fails, it
-   stops there, and Claude decides what to do next.
+5. **The steps run one after another.** Slipstream waits for the screen to settle between them. Right before it
+   clicks something it chose by name, it checks that it is still there. If a list has moved, it finds the right item again.
+   If it can't, it clicks nothing. If a step fails, it stops there, and Claude decides what to do next.
 
 Harmless steps can start early. Opening apps and sites, scrolling and searches it has learned can begin while you are
 still talking. Steps that can't be taken back, such as sending or deleting, wait until everything is known.
@@ -69,3 +71,5 @@ The engine is the same, with the same rules for staying safe. These things are d
 - **Reminders** are kept by Slipstream itself and appear as Windows notifications, because Windows has no reminders app
   that other programs can write to.
 - **Terminals inside code editors** are recognised, so commands typed there are checked.
+- **Not there yet:** the check right before each click that the chosen item hasn't moved, and the Model menu. Both are new in
+  0.7.0 for the Mac.

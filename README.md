@@ -73,6 +73,7 @@ start while you are still talking.
 | Hide the orb | The ✕ on it; ⌥⇧Space brings it back |
 | Voice off, typing only | Click the orb, then the waveform |
 | Go faster or slower | "go faster", "slow down" |
+| Choose the Claude model | Right-click the orb, or the menu bar icon › Model |
 | Be asked before it sends, pays or deletes | "ask me first", or the menu › Ask First; "turn off ask first" |
 | Click many times | Point at it: "click 300 times", "click as fast as you can for 10 seconds" |
 | See your desktop, even from a full-screen app | "go back to my desktop"; "bring my windows back" |
@@ -80,6 +81,10 @@ start while you are still talking.
 
 Simple one-step requests like these are done at once, without asking Claude, when the name you say is on the
 screen. Anything more goes to Claude, which takes a couple of seconds.
+
+**Model** starts on Automatic, the recommended choice: Slipstream picks the model by the speed you chose and how hard the
+task is. You can also pick Haiku, Sonnet, Opus or Fable yourself, and your choice is kept. Fable needs Claude Max, because on
+other plans it would cost extra. If you use up your plan's Fable for the week, Slipstream goes back to Automatic and tells you.
 
 ## It learns
 
@@ -144,6 +149,7 @@ It lists what it will remove and asks first. Claude's command line tool stays.
 ```yaml
 session:
   speed: fastest          # default | fastest
+  model: auto             # auto | haiku | sonnet | opus | fable (also in the menu, under Model)
   voice: true             # false: typing only, the microphone stays off
   voice_replies: false    # true: it also speaks short replies
   cursor: normal          # slow | normal | fast | instant: how fast its pointer moves

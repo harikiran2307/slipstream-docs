@@ -118,4 +118,6 @@ memory and speech recognition too.
 
 ## Not on Windows yet
 
-Spoken replies, a shortcut of your own, and the command line.
+Spoken replies, a shortcut of your own, the command line, and what is new in 0.7.0 for the Mac: the Model menu, and the check
+right before each click that a list hasn't moved. Until then, watch it when you ask it to delete or move several things in a
+list.
