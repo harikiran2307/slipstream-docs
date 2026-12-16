@@ -106,8 +106,8 @@ it to remember, and hints about the app you are in, go to Claude along with your
 ## Updates
 
 Slipstream looks for a new version on GitHub a few times a day. When there is one, its menu shows
-**Update to …**; nothing is installed until you choose it. While Slipstream is by invitation, it can't find new
-versions by itself yet, so ask the person who invited you. To stop it looking, choose *Edit Settings…* in the menu and add:
+**Update to …**; nothing is installed until you choose it. While Slipstream is by invitation, that opens your
+download page, where you get the new installer. To stop it looking, choose *Edit Settings…* in the menu and add:
 
 ```yaml
 updates:
