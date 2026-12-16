@@ -4,7 +4,7 @@ about: Something in Slipstream didn't work
 assignees: harikiran2307
 ---
 
-**This page is public. Leave out passwords, messages and anything else private.**
+Anyone can see this page, so please don't include passwords, contact details or personal messages.
 
 **What did you ask for?**
 

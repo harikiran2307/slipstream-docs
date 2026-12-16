@@ -9,7 +9,7 @@ body:
       value: |
         Slipstream is by invitation for now. Fill this in and submit it, and any reply comes on this same page.
 
-        **This page is public.** Leave out your email address, phone number and anything else private.
+        Anyone can see this page, so please don't include your email or phone number.
   - type: dropdown
     id: mac
     attributes:

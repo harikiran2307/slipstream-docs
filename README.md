@@ -152,8 +152,8 @@ hotkeys:
 
 ## Report a problem
 
-Open an [issue](https://github.com/harikiran2307/slipstream-docs/issues). Issues are public, so leave out
-passwords, messages and anything else private.
+Open an [issue](https://github.com/harikiran2307/slipstream-docs/issues). Anyone can see issues, so please
+don't include passwords, contact details or personal messages.
 
 ## Speech models
 
