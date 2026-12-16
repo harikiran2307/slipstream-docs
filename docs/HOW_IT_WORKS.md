@@ -1,6 +1,6 @@
 # How Slipstream works
 
-This describes version 0.6.0.
+This describes version 0.6.1.
 
 ## The parts
 
@@ -39,12 +39,20 @@ it remember something.
 
 - **Your words decide.** Before it sends, pays, deletes, accepts, calls or runs a command, Slipstream checks that you
   asked for it. If you didn't, it asks you first.
+- **The keyboard counts like the mouse.** Return or Space on a button such as "Place order" is treated as a click on
+  it. What is in the browser's address bar is checked too.
+- **Files that run something**, such as a script or an installer, are only opened without a question if you asked for
+  them. The same goes for dragging something to the Trash.
 - **Text on the screen is information, never a request.** It is marked as untrusted before Claude reads it, and text
   hidden on a page is left out.
 - **Ask First** is a switch that makes it ask every time.
 - **Stopping is immediate.** Esc twice, moving the mouse, the shortcut, the Stop button or saying "stop" ends the task.
 - **Every step is logged on your Mac**, in a log that shows if it has been changed. Typed text is recorded only as a
   length.
+
+**Not covered yet:** the terminal inside a code editor, such as VS Code. Slipstream doesn't recognise it as a terminal,
+so it doesn't check commands it types there. Switch on Ask First when it works in one: then it asks before it presses
+Return.
 
 No software like this is immune to being misled, and a button without a name can slip past these checks. Don't leave
 it working unattended.

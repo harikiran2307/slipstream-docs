@@ -44,6 +44,8 @@ you meant. Watch it, especially at first.
   something on the screen leads it towards sending, paying, deleting, agreeing to something or running a command that
   your words didn't ask for, it stops and asks you. Text that is hidden on a page is left out. No software like this is
   immune to being misled, though: don't leave it working unattended.
+- It doesn't recognise the terminal inside a code editor, such as VS Code, yet, so it doesn't check commands it types
+  there. Switch on Ask First when it works in one: then it asks before it presses Return.
 - It can't tell your voice from someone else's in the room. With other people or a TV around, switch on Ask First.
 - Files go to the Trash unless you say "permanently".
 - While it is on, it listens all the time, and speech it can't act on by itself uses your Claude
