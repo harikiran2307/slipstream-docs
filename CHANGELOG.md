@@ -1,5 +1,9 @@
 # Changes
 
+## 0.6.2 (2026-12-16)
+
+Sees what is open on top. Slipstream now always sees an open drop-down menu, a small panel or a web page's own dialog, even in a very crowded window or on a very long page, and looks at it first. It also clicks in the right place on text in menus and panels: before, with one of them open, it could aim beside the text, or take a button in it for invisible.
+
 ## 0.6.1 (2026-12-16)
 
 Safer still. Slipstream now also checks risky steps done with the keyboard: Return or Space on a button like “Place order” or “Send”, in whatever way it is pressed, counts as a click on it, so if you didn't ask for it, Slipstream asks first. It also looks at what is really in the browser's address bar, and asks before opening a file that runs something, such as a script or an installer, or dragging something to the Trash. What you ask for still runs at once. Copies of invited people now hear of new versions too.
