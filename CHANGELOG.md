@@ -1,5 +1,9 @@
 # Changes
 
+## 0.6.1 (2026-12-16)
+
+Safer still. Slipstream now also checks risky steps done with the keyboard: Return or Space on a button like “Place order” or “Send”, in whatever way it is pressed, counts as a click on it, so if you didn't ask for it, Slipstream asks first. It also looks at what is really in the browser's address bar, and asks before opening a file that runs something, such as a script or an installer, or dragging something to the Trash. What you ask for still runs at once. Copies of invited people now hear of new versions too.
+
 ## 0.6.0 (2026-12-16)
 
 Safer against hidden instructions. Slipstream now checks every risky step (sending, paying, deleting, accepting, calling, running commands) against your own words: if something on a web page, in an email or in a document leads it somewhere you didn't ask for, it stops and asks you. Text hidden on a page is left out, invisible buttons can't be clicked by name, and a request heard while a video is playing needs a click. What you do ask for still runs at once. Tasks it has learned are now repeated however you word them, without asking Claude.
