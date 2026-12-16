@@ -10,4 +10,4 @@ Anyone can see this page, so please don't include passwords, contact details or 
 
 **What happened instead?**
 
-**Slipstream version and macOS version:**
+**Mac or Windows, and which version of it and of Slipstream:**
