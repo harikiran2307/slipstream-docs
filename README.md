@@ -12,6 +12,7 @@ See it working on the [website](https://claude.ai/artifact/RD1pDytP5XpjcexwNQEbB
 
 This page holds Slipstream's guide, its [list of changes](CHANGELOG.md), [how it works](docs/HOW_IT_WORKS.md) and its
 [license](LICENSE). The app and its code aren't here: Slipstream is **by invitation for now**.
+To ask for one, [request access](https://github.com/harikiran2307/slipstream-docs/issues/new?template=request-access.yml).
 
 ## What you need
 

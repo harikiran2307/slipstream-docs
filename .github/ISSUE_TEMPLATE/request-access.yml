@@ -1,0 +1,40 @@
+name: Request access
+description: Ask for an invitation to use Slipstream
+title: "Access request"
+labels: ["access request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Slipstream is by invitation for now. Fill this in and submit it, and any reply comes on this same page.
+
+        **This page is public.** Leave out your email address, phone number and anything else private.
+  - type: dropdown
+    id: mac
+    attributes:
+      label: Which computer do you have?
+      options:
+        - A Mac with Apple silicon (M1 or newer)
+        - A Mac with an Intel chip
+        - A Windows PC
+        - I'm not sure
+    validations:
+      required: true
+  - type: dropdown
+    id: plan
+    attributes:
+      label: Do you have a paid Claude plan?
+      description: Slipstream needs one, Pro or Max.
+      options:
+        - "Yes"
+        - Not yet, but I'd get one
+        - "No"
+    validations:
+      required: true
+  - type: textarea
+    id: use
+    attributes:
+      label: What would you like to use it for?
+      description: Optional. A sentence is plenty.
+    validations:
+      required: false
