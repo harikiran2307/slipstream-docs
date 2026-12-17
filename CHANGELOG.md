@@ -1,10 +1,12 @@
 # Changes
 
+## 0.7.3 (2026-12-17)
+
+Safer clicks in lists, the rest of it. Slipstream now also notices when a new file or message with the same name comes in just as the chosen one goes, and when every row of a list looks the same: then it looks again instead of clicking. Buttons that delete, send or pay are only pressed when their whole row is still exactly the same.
+
 ## 0.7.2 (2026-12-17)
 
 Much safer clicks in lists. When the file, message or chat Slipstream chose has gone or moved, it never takes another one with the same name instead. It now compares the whole row, such as the kind and the date next to a file's name, and clicks only when it is sure. Otherwise it looks again. This is tried on thousands of random lists before every release. It also stops more reliably when you stop it twice in a row.
-
-**Known problem in 0.7.2:** in two rare cases it can still take another file that shows the same name: when a new one appears just as the chosen one goes, and in lists where every row looks exactly the same. Delete such files yourself until the next version, which fixes this.
 
 ## 0.7.1 (2026-12-17)
 
