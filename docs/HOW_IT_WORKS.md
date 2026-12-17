@@ -1,6 +1,6 @@
 # How Slipstream works
 
-This describes version 0.7.3 on a Mac and 0.7.4 on Windows. What is different on Windows is [at the end](#on-windows).
+This describes version 0.7.5 on a Mac and 0.7.4 on Windows. What is different on Windows is [at the end](#on-windows).
 
 ## The parts
 

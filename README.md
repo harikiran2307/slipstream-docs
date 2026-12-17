@@ -28,7 +28,7 @@ If you're invited, you get an installer. It downloads about 2.5 GB, installs
 Claude's command line tool if you don't have it, and asks you to sign in to Claude in your browser.
 
 Then, in **System Settings › Privacy & Security**, switch on **Slipstream** under **Accessibility**
-and **Screen & System Audio Recording**, and choose *Quit & Reopen* if macOS offers it. Press
+(macOS 27.3 and later: **System & App Protection Override**) and **Screen & System Audio Recording**, and choose *Quit & Reopen* if macOS offers it. Press
 **⌥⇧Space**, allow the microphone, and talk.
 
 ## Before you use it
