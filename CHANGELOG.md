@@ -1,5 +1,9 @@
 # Changes
 
+## 0.7.5 (2026-12-17)
+
+The menus work in full screen. With another app in full screen, clicking the Slipstream icon in the menu bar seemed to do nothing: its menu opened on the desktop behind. It now opens over the full-screen app, and so does the right-click menu of the pop-up. Slipstream also calls the Accessibility permission by its new name on macOS 27.3 and later, System & App Protection Override, so it is easier to find. And one more rare mix-up in lists is gone: a new file that says nearly the same as the chosen one, and takes its place just before the click, is left alone. (There is no 0.7.4 for the Mac.)
+
 ## 0.7.4 (2026-12-17, Windows only)
 
 The list of installed apps is read reliably. Right as Slipstream opened, reading the apps on the PC could fail, and then it didn't know them by name. Now it reads them one at a time, and if that ever fails it tries again and says so in its log.
