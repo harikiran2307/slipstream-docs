@@ -4,6 +4,8 @@
 
 Much safer clicks in lists. When the file, message or chat Slipstream chose has gone or moved, it never takes another one with the same name instead. It now compares the whole row, such as the kind and the date next to a file's name, and clicks only when it is sure. Otherwise it looks again. This is tried on thousands of random lists before every release. It also stops more reliably when you stop it twice in a row.
 
+**Known problem in 0.7.2:** in two rare cases it can still take another file that shows the same name: when a new one appears just as the chosen one goes, and in lists where every row looks exactly the same. Delete such files yourself until the next version, which fixes this.
+
 ## 0.7.1 (2026-12-17)
 
 Fewer needless questions, and safer clicks on things with the same name. Setting a colour, such as typing a colour code while Slipstream draws, no longer makes it ask first, and neither does putting a shape behind others. Everything else is still asked about as before. And when several files in a list show the same name, Slipstream tells them apart by what stands next to them, such as their kind. If nothing does and the list has changed, it looks again instead of clicking.
