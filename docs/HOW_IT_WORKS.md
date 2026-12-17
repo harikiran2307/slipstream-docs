@@ -1,6 +1,6 @@
 # How Slipstream works
 
-This describes version 0.7.2 for the Mac and version 0.6.2 for Windows. What is different on Windows is
+This describes version 0.7.3 for the Mac and version 0.6.2 for Windows. What is different on Windows is
 [at the end](#on-windows).
 
 ## The parts
@@ -24,8 +24,8 @@ This describes version 0.7.2 for the Mac and version 0.6.2 for Windows. What is 
 5. **The steps run one after another.** Slipstream waits for the screen to settle between them. Right before it
    clicks something it chose by name, it checks that it is still there. If a list has moved, it finds the right item again.
    Files that show the same name are told apart by the rest of their row, such as the kind and the date. If the one it
-   chose has gone, or it can't be sure, it clicks nothing and looks again. In rare cases it can
-   still mix up files that show the same name, so delete those yourself for now. A click on a point in a picture, such as a game or a drawing, isn't checked this way. If a step
+   chose has gone, or it can't be sure, it clicks nothing and looks again. Two rows that look
+   exactly the same can't always be told apart, and a click on a point in a picture, such as a game or a drawing, isn't checked this way. If a step
    fails, it stops there, and Claude decides what to do next.
 
 Harmless steps can start early. Opening apps and sites, scrolling and searches it has learned can begin while you are
