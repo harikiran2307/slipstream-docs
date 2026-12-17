@@ -39,6 +39,8 @@ Watch it, especially at first.
   else.
 - It can't tell your voice from someone else's in the room. With other people or a TV around, switch on Ask First.
 - Files go to the Recycle Bin. One that can't go there isn't deleted.
+- Before it clicks something it chose by name in a list, it checks that it is still there. Two rows that look exactly the same
+  can't always be told apart, so if one of them matters to you, delete it yourself.
 
 ## Using it
 
@@ -50,6 +52,7 @@ Right-click either orb for the menu.
 | Ask | Just speak (there is no wake word), or click the orb and type |
 | Change course | Say it while it works: "no, the first one" |
 | Go faster or slower | "go faster", "slow down" |
+| Choose the Claude model | The menu › Model. Automatic is the recommended choice; Fable needs Claude Max |
 | Undo | "undo" |
 | Voice off, typing only | Click the orb, then the microphone |
 | Turn it off | "turn off", or the menu |
@@ -118,6 +121,4 @@ memory and speech recognition too.
 
 ## Not on Windows yet
 
-Spoken replies, a shortcut of your own, the command line, and what is new on the Mac since 0.7.0: the Model menu, the check
-right before each click that a list hasn't moved, and fewer needless questions in drawing apps. Until then, watch it when you
-ask it to delete or move several things in a list.
+Spoken replies, a shortcut of your own, and the command line.

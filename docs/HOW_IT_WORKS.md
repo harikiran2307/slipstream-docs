@@ -1,7 +1,6 @@
 # How Slipstream works
 
-This describes version 0.7.3 for the Mac and version 0.6.2 for Windows. What is different on Windows is
-[at the end](#on-windows).
+This describes version 0.7.3, on a Mac and on Windows. What is different on Windows is [at the end](#on-windows).
 
 ## The parts
 
@@ -76,5 +75,3 @@ The engine is the same, with the same rules for staying safe. These things are d
 - **Reminders** are kept by Slipstream itself and appear as Windows notifications, because Windows has no reminders app
   that other programs can write to.
 - **Terminals inside code editors** are recognised, so commands typed there are checked.
-- **Not there yet:** the check right before each click that the chosen item hasn't moved, the Model menu, and leaving out the
-  questions about colours and "Send backward". These are new on the Mac since 0.7.0.
