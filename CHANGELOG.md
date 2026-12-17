@@ -1,5 +1,9 @@
 # Changes
 
+## 0.7.4 (2026-12-17, Windows only)
+
+The list of installed apps is read reliably. Right as Slipstream opened, reading the apps on the PC could fail, and then it didn't know them by name. Now it reads them one at a time, and if that ever fails it tries again and says so in its log.
+
 ## 0.7.3 (2026-12-17)
 
 Safer clicks in lists, the rest of it. Slipstream now also notices when a new file or message with the same name comes in just as the chosen one goes, and when every row of a list looks the same: then it looks again instead of clicking. Buttons that delete, send or pay are only pressed when their whole row is still exactly the same.
