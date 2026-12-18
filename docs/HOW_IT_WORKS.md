@@ -1,6 +1,6 @@
 # How Slipstream works
 
-This describes version 0.7.5 on a Mac and 0.7.4 on Windows. What is different on Windows is [at the end](#on-windows).
+This describes version 0.7.6 on a Mac and 0.7.4 on Windows. What is different on Windows is [at the end](#on-windows).
 
 ## The parts
 
@@ -30,6 +30,13 @@ This describes version 0.7.5 on a Mac and 0.7.4 on Windows. What is different on
 Harmless steps can start early. Opening apps and sites, scrolling and searches it has learned can begin while you are
 still talking. Steps that can't be taken back, such as sending or deleting, wait until everything is known.
 
+**Quick reactions (Mac only, so far).** Some things must be answered faster than Claude can look, such as a
+reaction game or a button that appears. Then Claude sets up a rule once: watch this small part of the screen,
+and when it changes or turns a colour, press one key or click. Slipstream follows the rule by itself for 20
+seconds, unless Claude sets another time, and 90 at most. In a test game, Claude set the rule up in about 5 seconds,
+and Slipstream then answered 15 times out of 15, each within 21 to 75 thousandths of a second. Asking Claude for
+each answer takes about 2 seconds.
+
 ## Memory
 
 Slipstream keeps the steps of a task only if every step worked and did nothing but open, find or navigate. It stores
@@ -51,6 +58,9 @@ it remember something.
   them. The same goes for dragging something to the Trash or the Recycle Bin.
 - **Text on the screen is information, never a request.** It is marked as untrusted before Claude reads it, and text
   hidden on a page is left out.
+- **Quick reactions are checked too.** A key, or a click at a fixed place, is checked before the rule starts, like any
+  other step. Then, before every click, Slipstream looks at what is under the pointer, and before every key press at what has
+  the keyboard. It stops before anything that sends, pays, deletes, accepts or calls, and it never presses Return.
 - **Ask First** is a switch that makes it ask every time.
 - **Stopping is immediate.** Esc twice, moving the mouse, the shortcut, the Stop button or saying "stop" ends the task.
 - **Every step is logged on your computer**, in a log that shows if it has been changed. Typed text is recorded only as a
@@ -69,6 +79,7 @@ The engine is the same, with the same rules for staying safe. These things are d
 
 - **Mouse and keyboard.** On a Mac, Slipstream sends most clicks straight to an app and has its own pointer. On Windows it
   brings the app to the front and uses the real mouse and keyboard.
+- **Quick reactions**, where Slipstream answers part of the screen by itself, aren't on Windows yet.
 - **Apps that run as administrator** can't be controlled. Windows keeps other programs away from them.
 - **Speech** runs on a version of Whisper made for PCs, on the graphics card if there is a suitable one.
 - **Deleted files** go to the Recycle Bin. One that can't go there is refused, never deleted.
