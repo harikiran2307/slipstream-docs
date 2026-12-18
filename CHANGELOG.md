@@ -1,5 +1,9 @@
 # Changes
 
+## 0.7.6 (2026-12-18)
+
+Instant reactions. Slipstream can now watch part of the screen by itself and answer at once, without asking Claude each time, for things that need a quick hand, such as clicking a box the moment it turns green. In a simple reaction game it caught 15 of 15, each within a few hundredths of a second; asking Claude for every click takes about two seconds. Before every click or key press it checks what would be pressed, and stops instead of pressing anything that sends, pays, deletes, accepts or calls. It never presses Return, watches for 90 seconds at most, and stops at once when you stop Slipstream.
+
 ## 0.7.5 (2026-12-17)
 
 The menus work in full screen. With another app in full screen, clicking the Slipstream icon in the menu bar seemed to do nothing: its menu opened on the desktop behind. It now opens over the full-screen app, and so does the right-click menu of the pop-up. Slipstream also calls the Accessibility permission by its new name on macOS 27.3 and later, System & App Protection Override, so it is easier to find. And one more rare mix-up in lists is gone: a new file that says nearly the same as the chosen one, and takes its place just before the click, is left alone. (There is no 0.7.4 for the Mac.)
